@@ -1,0 +1,19 @@
+<svg width="1200" height="600" viewBox="0 0 1200 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="heroGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F0D1C0;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#D6C180;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#D695A5;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="coupleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:0.9" />
+      <stop offset="100%" style="stop-color:#F0D1C0;stop-opacity:0.8" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="600" fill="url(#heroGrad)"/>
+  <circle cx="400" cy="200" r="60" fill="url(#coupleGrad)"/>
+  <circle cx="600" cy="200" r="60" fill="url(#coupleGrad)"/>
+  <path d="M400 260C400 240 420 220 450 220H550C580 220 600 240 600 260V350H400V260Z" fill="url(#coupleGrad)"/>
+  <text x="600" y="450" font-family="serif" font-size="48" fill="#8B4513" text-anchor="middle">Find Your Perfect Match</text>
+  <text x="600" y="500" font-family="sans-serif" font-size="24" fill="#8B4513" text-anchor="middle">Elegant • Trusted • Modern</text>
+</svg>

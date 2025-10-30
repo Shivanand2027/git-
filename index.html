@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Matrimony - Find Your Perfect Match</title>
+    <meta name="description" content="Modern, elegant matrimonial platform to find your perfect match.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="loading-overlay" id="loading-overlay">
+        <div class="loading-spinner"></div>
+    </div>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" data-sticky>
+        <div class="container header-inner">
+            <a class="logo" href="#" aria-label="Matrimony Home">
+                <span class="logo-mark">◆</span>
+                <span class="logo-text">Matrimony</span>
+            </a>
+            <nav class="nav" aria-label="Primary">
+                <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">☰</button>
+                <ul id="nav-menu" class="nav-menu">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#stories">Success Stories</a></li>
+                    <li><a href="#plans">Membership</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#login">Login/Signup</a></li>
+                </ul>
+            </nav>
+            <div class="header-ctas">
+                <button id="theme-toggle" class="btn icon-btn" aria-label="Toggle dark mode" title="Toggle dark mode">🌙</button>
+                <a class="btn cta" href="#signup">Join Now</a>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-bg" role="img" aria-label="Happy couple" style="background-image: url('https://images.unsplash.com/photo-1511285560929-80b456fea0bc?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2069&q=80');"></div>
+            <div class="container hero-inner">
+                <div class="hero-copy">
+                    <h1>Find Your Perfect Match</h1>
+                    <p class="sub">A modern, trusted and culturally elegant platform to meet your life partner.</p>
+                    <div class="quick-search" role="search" aria-label="Quick match search">
+                        <form id="quick-search-form" class="search-grid">
+                            <label class="field">
+                                <span>Gender</span>
+                                <select name="gender" required>
+                                    <option value="">Select</option>
+                                    <option>Female</option>
+                                    <option>Male</option>
+                                    <option>Other</option>
+                                </select>
+                            </label>
+                            <label class="field">
+                                <span>Age</span>
+                                <div class="age-range">
+                                    <input type="number" name="ageMin" min="18" max="80" placeholder="Min" required>
+                                    <span class="sep">–</span>
+                                    <input type="number" name="ageMax" min="18" max="80" placeholder="Max" required>
+                                </div>
+                            </label>
+                            <label class="field">
+                                <span>Religion/Caste</span>
+                                <select name="religion">
+                                    <option value="">Any</option>
+                                    <option>Hindu</option>
+                                    <option>Muslim</option>
+                                    <option>Sikh</option>
+                                    <option>Christian</option>
+                                    <option>Jain</option>
+                                    <option>Buddhist</option>
+                                </select>
+                            </label>
+                            <label class="field">
+                                <span>City</span>
+                                <input type="text" name="city" placeholder="e.g., Mumbai">
+                            </label>
+                            <button class="btn cta search-btn" type="submit">Search</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="features section">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Why Choose Us</h2>
+                    <p>Premium experience with privacy, trust and meaningful connections.</p>
+                </div>
+                <div class="feature-grid">
+                    <article class="card feature-card">
+                        <div class="icon">✔️</div>
+                        <h3>Verified Profiles</h3>
+                        <p>Multi-step verification and moderation for genuine members.</p>
+                    </article>
+                    <article class="card feature-card">
+                        <div class="icon">🛡️</div>
+                        <h3>Secure Platform</h3>
+                        <p>Private by default with modern encryption and safety tools.</p>
+                    </article>
+                    <article class="card feature-card">
+                        <div class="icon">🤖</div>
+                        <h3>AI Matchmaking</h3>
+                        <p>Smart recommendations that learn your preferences.</p>
+                    </article>
+                    <article class="card feature-card">
+                        <div class="icon">💬</div>
+                        <h3>Easy Communication</h3>
+                        <p>Chat, likes and interest requests with respectful controls.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Success Stories -->
+        <section id="stories" class="stories section">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Success Stories</h2>
+                    <p>Real couples who found love on our platform.</p>
+                </div>
+                <div class="slider" data-slider="stories">
+                    <button class="slider-btn prev" aria-label="Previous">←</button>
+                    <div class="slides">
+                        <figure class="slide card">
+                            <img src="https://images.unsplash.com/photo-1519741497674-611481863552?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Ananya & Rahul" loading="lazy" class="lazy-image">
+                            <figcaption>
+                                <blockquote>"We matched in weeks and married last spring."</blockquote>
+                                <div class="meta">Ananya & Rahul • Mar 2024</div>
+                            </figcaption>
+                        </figure>
+                        <figure class="slide card">
+                            <img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Sara & Arjun" loading="lazy" class="lazy-image">
+                            <figcaption>
+                                <blockquote>"The process felt safe, elegant and effortless."</blockquote>
+                                <div class="meta">Sara & Arjun • Dec 2023</div>
+                            </figcaption>
+                        </figure>
+                        <figure class="slide card">
+                            <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Meera & Kunal" loading="lazy" class="lazy-image">
+                            <figcaption>
+                                <blockquote>"Thoughtful matches that respected our values."</blockquote>
+                                <div class="meta">Meera & Kunal • Aug 2023</div>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <button class="slider-btn next" aria-label="Next">→</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Membership Plans -->
+        <section id="plans" class="plans section">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Membership Plans</h2>
+                    <p>Choose a plan that suits your journey.</p>
+                </div>
+                <div class="plan-grid">
+                    <article class="card plan">
+                        <h3>Free</h3>
+                        <p class="price">₹0<span>/mo</span></p>
+                        <ul class="features-list">
+                            <li>Basic search</li>
+                            <li>Limited profile views</li>
+                            <li>Like up to 5 profiles/day</li>
+                        </ul>
+                        <a href="#signup" class="btn">Get Started</a>
+                    </article>
+                    <article class="card plan recommended">
+                        <div class="badge">Recommended</div>
+                        <h3>Premium</h3>
+                        <p class="price">₹799<span>/mo</span></p>
+                        <ul class="features-list">
+                            <li>Unlimited search</li>
+                            <li>Priority matches</li>
+                            <li>Initiate chats</li>
+                            <li>Read receipts</li>
+                        </ul>
+                        <a href="#signup" class="btn cta">Upgrade</a>
+                    </article>
+                    <article class="card plan">
+                        <h3>Elite</h3>
+                        <p class="price">₹2,499<span>/mo</span></p>
+                        <ul class="features-list">
+                            <li>Dedicated relationship manager</li>
+                            <li>Handpicked introductions</li>
+                            <li>Concierge support</li>
+                        </ul>
+                        <a href="#contact" class="btn">Talk to Us</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section id="testimonials" class="testimonials section">
+            <div class="container">
+                <div class="section-head">
+                    <h2>What Members Say</h2>
+                    <p>Trusted by thousands of families.</p>
+                </div>
+                <div class="slider" data-slider="testimonials">
+                    <button class="slider-btn prev" aria-label="Previous">←</button>
+                    <div class="slides">
+                        <figure class="slide card quote">
+                            <blockquote>“Beautiful UI and very respectful community.”</blockquote>
+                            <figcaption>— Priya, ★★★★★</figcaption>
+                        </figure>
+                        <figure class="slide card quote">
+                            <blockquote>“Matches were relevant and meaningful.”</blockquote>
+                            <figcaption>— Mohan, ★★★★☆</figcaption>
+                        </figure>
+                        <figure class="slide card quote">
+                            <blockquote>“I felt safe throughout my journey.”</blockquote>
+                            <figcaption>— Aisha, ★★★★★</figcaption>
+                        </figure>
+                    </div>
+                    <button class="slider-btn next" aria-label="Next">→</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Optional Match Cards -->
+        <section id="matches" class="matches section">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Suggested Matches</h2>
+                    <p>Curated profiles based on your preferences.</p>
+                </div>
+                <div class="match-grid">
+                    <article class="card match">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Riya, 27, Pune" loading="lazy" class="lazy-image">
+                        <div class="info">
+                            <h3>Riya, 27</h3>
+                            <p>Pune</p>
+                            <a href="#" class="btn">View Profile</a>
+                        </div>
+                    </article>
+                    <article class="card match">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Karan, 30, Delhi" loading="lazy" class="lazy-image">
+                        <div class="info">
+                            <h3>Karan, 30</h3>
+                            <p>Delhi</p>
+                            <a href="#" class="btn">View Profile</a>
+                        </div>
+                    </article>
+                    <article class="card match">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Meera, 29, Bengaluru" loading="lazy" class="lazy-image">
+                        <div class="info">
+                            <h3>Meera, 29</h3>
+                            <p>Bengaluru</p>
+                            <a href="#" class="btn">View Profile</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer id="contact" class="site-footer">
+            <div class="container footer-grid">
+                <div class="foot-brand">
+                    <a class="logo" href="#">
+                        <span class="logo-mark">◆</span>
+                        <span class="logo-text">Matrimony</span>
+                    </a>
+                    <p>Elegant, safe and meaningful matchmaking for modern families.</p>
+                    <div class="social">
+                        <a href="#" aria-label="Instagram">📸</a>
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                    </div>
+                </div>
+                <nav class="foot-links" aria-label="Footer">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#stories">Success Stories</a></li>
+                        <li><a href="#plans">Membership</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#matches">Matches</a></li>
+                    </ul>
+                </nav>
+                <div class="foot-sub">
+                    <h4>Subscribe</h4>
+                    <form class="subscribe" id="subscribe-form">
+                        <input type="email" placeholder="Your email" required>
+                        <button class="btn cta" type="submit">Subscribe</button>
+                    </form>
+                    <p class="muted">By subscribing you agree to our terms and privacy policy.</p>
+                </div>
+            </div>
+            <div class="container tiny">© <span id="year"></span> Matrimony. All rights reserved.</div>
+        </footer>
+
+        <!-- Floating chat bot icon -->
+        <button class="chatbot" aria-label="Open assistant">💬</button>
+    </main>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
+
+

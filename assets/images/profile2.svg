@@ -1,0 +1,14 @@
+<svg width="300" height="400" viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="profile2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#D695A5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F0D1C0;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="300" height="400" fill="url(#profile2)"/>
+  <circle cx="150" cy="120" r="60" fill="#FFFFFF"/>
+  <path d="M120 180C120 170 130 160 150 160H150C170 160 180 170 180 180V220H120V180Z" fill="#FFFFFF"/>
+  <text x="150" y="280" font-family="serif" font-size="24" fill="#8B4513" text-anchor="middle">Karan, 30</text>
+  <text x="150" y="310" font-family="sans-serif" font-size="18" fill="#8B4513" text-anchor="middle">Delhi</text>
+  <text x="150" y="350" font-family="sans-serif" font-size="14" fill="#8B4513" text-anchor="middle">Business Analyst</text>
+</svg>
